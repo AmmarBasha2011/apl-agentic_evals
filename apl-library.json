@@ -1,0 +1,20 @@
+{
+  "name": "agentic_evals",
+  "package": "agentic-evals",
+  "version": "1.0.0",
+  "title": "مكتبة agentic_evals للغة APL",
+  "description": "مكتبة agentic_evals للغة APL. كلمات عربية للغة APL تلف حزمة agentic_evals.",
+  "entry": "agentic_evals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentic-evals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentic_evals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentic_evals"
+}
