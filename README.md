@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة agentic_evals للغة APL
 
 مكتبة agentic_evals للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agentic_evals`.
